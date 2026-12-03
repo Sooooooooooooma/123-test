@@ -79,6 +79,7 @@ const App = () => {
                     {todo}
 
                     <button onClick={() => handleDelete(index)}>削除</button>
+                    <button>独裁スイッチ</button>
 
                     <button onClick={() => handleEditStart(index)}>編集</button>
                   </>
